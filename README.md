@@ -1,13 +1,26 @@
 ﻿# Three-Body-Problem
 
-#How to run after downloading from github:
+A Manim 3D animation that numerically solves and displays the equal-mass three-body problem.
 
-#1. Install Manim Community Edition (CE) if you haven't already. You can find the installation instructions on the official Manim website: https://docs.manim.community/en/stable/installation.html
+## Requirements
 
-#2. Open a terminal or command prompt.
+- Python 3
+- Manim Community Edition
+- NumPy
+- SciPy
 
-#3. Navigate to the directory where you saved the MTBP.py file using the cd command. For example:   cd path/to/your/directory
+Install the Python dependencies:
 
-#4. Run the following command to render the animation:
+```bash
+python -m pip install manim numpy scipy
+```
 
-#   manim -pqh MTBP.py ThreeBodySimulation3D
+## Run
+
+From the project directory:
+
+```bash
+manim -pqh TBP_A.py ThreeBodySimulation3D
+```
+
+The `-p` option plays the finished animation, `-qh` uses a low-quality render, and `-qk` uses a 4K render.
